@@ -1,0 +1,36 @@
+# Games, saves, states and firmware belong to whoever owns them.
+/roms/
+*.sfc
+*.smc
+*.swc
+*.fig
+*.srm
+*.sav
+*.rtc
+*.state*
+*.st[0-9]
+# Fetched or built.
+/ref/
+/target/
+/dist/
+/releases/
+/.venv/
+__pycache__/
+*.zip
+*.so
+# What the device and the scripts write.
+/bench/
+/logs/
+*.log
+/device.env
+/STOP
+/DONE
+# Private working files: how the work on this copy is run.
+/PROMPT.md
+/run.sh
+# Editors and systems.
+.DS_Store
+*.swp
+/.vscode/
+/.idea/
+/.claude/

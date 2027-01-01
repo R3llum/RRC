@@ -1,0 +1,18 @@
+[package]
+name = "rrc-libretro"
+description = "The libretro interface of RRC"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rrc_libretro"
+crate-type = ["cdylib"]
+
+[dependencies]
+libc.workspace = true
+rrc-core = { path = "../rrc-core" }
+
+[lints]
+workspace = true
